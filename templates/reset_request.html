@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>忘記密碼</h2>
+<form method="post">
+<label>Email: <input type="email" name="email"></label><br>
+<button type="submit">寄送重設連結</button>
+</form>
+{% if error %}<p style="color:red;">{{error}}</p>{% endif %}
+{% endblock %}

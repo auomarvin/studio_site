@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>作品集</h2>
+<ul>
+{% for p in projects %}
+<li><b>{{p[1]}}</b> - {{p[2]}}</li>
+{% endfor %}
+</ul>
+{% endblock %}
